@@ -163,9 +163,19 @@
 	"wikibase-listdatatypes-contentmath-body": "Literales Datenfeld für mathematische Ausdrücke, Formeln, Gleichungen und ähnliches, ausgedrückt in der DRMF/DLMF-Variante von LaTeX.",
 	"mathsearch-mathml-invalid": "Ungültiges MathML: $1",
 	"ipfsupload": "Hochladen auf IPFS",
-	"ipfsupload-summary": "Die Datei wurde dem IPFS-Knoten dieses Wikis hinzugefügt und dort angepinnt.",
+	"ipfsupload-summary": "Die Datei wurde dem IPFS-Knote n dieses Wikis hinzugefügt und dort angepinnt. Das Wiki signiert seine CID mit einem Schlüssel, den es für dich verwahrt, damit D-LOCKSS dich als Hochladenden erfassen kann.",
 	"ipfsupload-file": "Datei:",
+	"ipfsupload-key": "Öffentlicher Schlüssel:",
+	"ipfsupload-nokey": "Noch keine. Dein erstes Upload schafft einen.",
+	"ipfsupload-download": "Privaten Schlüssel herunterladen",
+	"ipfsupload-section-file": "Datei",
+	"ipfsupload-section-key": "Dein Schlüssel",
+	"ipfsupload-submit": "Hochladen und signieren",
+	"ipfsupload-passphrase": "Passphrase für deinen Schlüssel:",
+	"ipfsupload-passphrase-help": "Das Wiki verwahrt einen Schlüssel für dich auf und signiert deine Dateien damit. Eine Passphrase sorgt dafür, dass der Schlüssel ohne dich unbrauchbar ist; das Wiki kann ihn nicht wiederherstellen. Lass das Feld leer, wenn du keine Passphrase festlegen möchtest: Dann kann jeder, der die Datenbank des Wikis einsehen kann, in deinem Namen signieren.",
+	"ipfsupload-newkey": "Erstelle einen neuen Schlüssel mit dieser Passphrase, falls sich der alte nicht öffnen lässt, z. B. weil du ihn vergessen hast. Was der alte Schlüssel signiert hat, bleibt signiert.",
+	"ipfsupload-badpassphrase": "Die Passphrase stimmt nicht mit deinem Schlüssel überein. Falls du sie vergessen hast, erstelle bitte einen neuen Schlüssel.",
 	"ipfsupload-nofile": "Es wurde keine Datei hochgeladen.",
 	"ipfsupload-error": "Der IPFS-Knoten konnte die Datei nicht hinzufügen: $1",
-	"ipfsupload-done": "Die Datei wurde mit der CID <code>$1</code> hinzugefügt."
+	"ipfsupload-done": "Die Datei wurde mit der CID <code>$1</code> hinzugefügt und mit deinem Schlüssel <code>$2</code> signiert."
 }

@@ -71,9 +71,19 @@
 	"wikibase-listdatatypes-contentmath-body": "Goob xogeed toos ah oo loogu talagalay oraahyada xisaabeed, qaacidooyinka, isla'egyada iyo wixii la mid ah, kuwaas oo lagu muujiyey nooca LaTeX ee DRMF/DLMF.",
 	"mathsearch-mathml-invalid": "MathML aan sax ahayn: $1",
 	"ipfsupload": "Ku soo geli IPFS",
-	"ipfsupload-summary": "Faylka waxaa lagu darayaa noodhka IPFS ee wiki-gan, halkaasna waa lagu xajinayaa.",
+	"ipfsupload-summary": "Faylka waxaa lagu darayaa noodhka IPFS ee wiki-gan, halkaasna waa lagu xajinayaa. Wiki-gu wuxuu CID-gaaga ku saxiixaa furaha uu kuu hayo, si D-LOCKSS uu kuugu diiwaangeliyo qofka faylka soo geliyay.",
 	"ipfsupload-file": "Faylka:",
+	"ipfsupload-key": "Furaha dadweynaha:",
+	"ipfsupload-nokey": "Weli ma jiro. Soo gelintaada ugu horreysa ayaa abuuri doonta mid.",
+	"ipfsupload-download": "Soo dejiso furaha gaarka ah",
+	"ipfsupload-section-file": "Fayl",
+	"ipfsupload-section-key": "Furahaaga",
+	"ipfsupload-submit": "Soo geli iyo saxiix",
+	"ipfsupload-passphrase": "Weedha sirta ah ee furahaaga:",
+	"ipfsupload-passphrase-help": "Wiki-gu wuxuu kuu kaydiyaa furaha, wuxuuna ku saxiixaa faylashaada. Weedh sir ah ayaa ka dhigaysa in furaha aan la isticmaali karin adiga la'aantaa; wiki-gu ma soo ceshan karo. Madhan ka tag haddii aadan rabin weedh sir ah: markaas qof kasta oo akhrin kara kaydka xogta wiki-ga wuxuu ku saxiixi karaa magacaaga.",
+	"ipfsupload-newkey": "Abuur furaha cusub adigoo adeegsanaya weedhan sirta ah haddii aysan furin furihii hore, tusaale ahaan, haddii aad illowday. Waxa furihii hore saxiixay weli saxiix ayuu ahaanayaa.",
+	"ipfsupload-badpassphrase": "Weedha sirta ahi kuma habboona furahaaga. Haddii aad illowday, abuur furaha cusub.",
 	"ipfsupload-nofile": "Wax fayl ah lama soo gelin.",
 	"ipfsupload-error": "Noodhka IPFS ma awoodin inuu faylka ku daro: $1",
-	"ipfsupload-done": "Faylka waxaa lagu daray CID-ga <code>$1</code>."
+	"ipfsupload-done": "Faylka waxaa lagu daray CID-ga <code>$1</code>, waxaana lagu saxiixay furahaaga <code>$2</code>."
 }

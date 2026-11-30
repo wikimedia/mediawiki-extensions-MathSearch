@@ -157,5 +157,21 @@
 	"math-tex2nb-purge": "Počisti predpomnjene zadetke.",
 	"datatypes-type-contentmath": "Matematični izraz (vsebina)",
 	"wikibase-listdatatypes-contentmath-head": "Matematični izraz (vsebina)",
-	"wikibase-listdatatypes-contentmath-body": "Polje za dobesedni zapis matematičnih izrazov, formul, enačb in podobnega, izraženih v DRMF/DLMF-različici zapisa LaTeX."
+	"wikibase-listdatatypes-contentmath-body": "Polje za dobesedni zapis matematičnih izrazov, formul, enačb in podobnega, izraženih v DRMF/DLMF-različici zapisa LaTeX.",
+	"ipfsupload": "Naloži na IPFS",
+	"ipfsupload-summary": "Datoteka je dodana vozlišču IPFS tega vikija in pripeta tam. Viki podpiše svoj CID s ključem, ki ga hrani za vas, tako da vas lahko D-LOCKSS zabeleži kot naložnika.",
+	"ipfsupload-file": "Datoteka:",
+	"ipfsupload-key": "Javni ključ:",
+	"ipfsupload-nokey": "Še noben. Ustvari ga vaše prvo nalaganje.",
+	"ipfsupload-download": "Prenesi zasebni ključ",
+	"ipfsupload-section-file": "Datoteka",
+	"ipfsupload-section-key": "Vaš ključ",
+	"ipfsupload-submit": "Naloži in podpiši",
+	"ipfsupload-passphrase": "Geselska fraza vašega ključa:",
+	"ipfsupload-passphrase-help": "Wiki hrani ključ za vas in z njim podpisuje vaše datoteke. Geselska fraza preprečuje, da bi ključ lahko uporabljal kdo drug razen vas; viki je ne more obnoviti. Če je ne želite, pustite polje prazno: v tem primeru se bo lahko vsak, ki ima dostop do zbirke podatkov vikija, podpisoval v vašem imenu.",
+	"ipfsupload-newkey": "Ustvarite nov ključ s to geselsko frazo, če ne odpre stare, npr. ker ste jo pozabili. Kar je podpisal stari ključ, ostane podpisano.",
+	"ipfsupload-badpassphrase": "Geselska fraza ne ustreza vašemu ključu. Če ste jo pozabili, ustvarite nov ključ.",
+	"ipfsupload-nofile": "Naložena ni bila nobena datoteka.",
+	"ipfsupload-error": "Vozlišče IPFS ni moglo dodati datoteke: $1",
+	"ipfsupload-done": "Datoteka je bila dodana s CID <code>$1</code> in podpisana z vašim ključem <code>$2</code>."
 }

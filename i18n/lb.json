@@ -56,5 +56,8 @@
 	"datatypes-type-contentmath": "Mathemateschen Ausdrock (Inhalt)",
 	"wikibase-listdatatypes-contentmath-head": "Mathemateschen Ausdrock (Inhalt)",
 	"ipfsupload-file": "Fichier:",
+	"ipfsupload-key": "Ëffentleche Schlëssel:",
+	"ipfsupload-section-file": "Fichier",
+	"ipfsupload-section-key": "Äre Schlëssel",
 	"ipfsupload-nofile": "Et gouf kee Fichier eropgelueden."
 }
