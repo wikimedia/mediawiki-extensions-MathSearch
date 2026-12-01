@@ -71,5 +71,7 @@
 	"math-tex2nb-header": "Specifica il tuo input",
 	"datatypes-type-contentmath": "Espressione matematica (contenuto)",
 	"wikibase-listdatatypes-contentmath-head": "Espressione matematica (contenuto)",
-	"wikibase-listdatatypes-contentmath-body": "Campo dati letterale per espressioni matematiche, formule, equazioni e simili, espresse nella variante DRMF/DLMF di LaTeX."
+	"wikibase-listdatatypes-contentmath-body": "Campo dati letterale per espressioni matematiche, formule, equazioni e simili, espresse nella variante DRMF/DLMF di LaTeX.",
+	"ipfsupload-section-file": "File",
+	"ipfsupload-section-key": "La tua chiave"
 }
