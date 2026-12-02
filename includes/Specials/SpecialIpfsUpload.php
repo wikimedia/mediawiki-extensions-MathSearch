@@ -117,7 +117,8 @@ class SpecialIpfsUpload extends FormSpecialPage {
 
 	public function onSuccess() {
 		if ( $this->cid !== '' ) {
-			$this->getOutput()->addWikiMsg( 'ipfsupload-done', $this->cid, $this->key );
+			$this->getOutput()->addWikiMsg( 'ipfsupload-done', $this->cid, $this->key,
+				$this->getConfig()->get( 'MathSearchDlockssMonitor' ) . $this->cid );
 		}
 	}
 

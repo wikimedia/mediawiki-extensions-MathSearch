@@ -236,6 +236,10 @@
 			"value": null,
 			"description": "Bearer token for the Kubo API, if it is protected with API.Authorizations."
 		},
+		"MathSearchDlockssMonitor": {
+			"value": "https://dlockss-monitor.wmcloud.org/#file/",
+			"description": "Prefix of the D-LOCKSS monitor page of a CID. Special:IpfsUpload links the uploaded CID there."
+		},
 		"MathSearchMode": {
 			"value": "latexml"
 		},

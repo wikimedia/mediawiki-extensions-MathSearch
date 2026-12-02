@@ -178,5 +178,5 @@
 	"ipfsupload-badpassphrase": "The passphrase does not match your key. If you forgot it, create a new key.",
 	"ipfsupload-nofile": "No file was uploaded.",
 	"ipfsupload-error": "The IPFS node could not add the file: $1",
-	"ipfsupload-done": "The file was added with the CID <code>$1</code> and signed with your key <code>$2</code>."
+	"ipfsupload-done": "The file was added with the CID [$3 <code>$1</code>] and signed with your key <code>$2</code>."
 }

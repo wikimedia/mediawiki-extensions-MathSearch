@@ -56,10 +56,13 @@ class SpecialIpfsUploadTest extends SpecialPageTestBase {
 	public function testStoresTheSignatureOfTheCid() {
 		$user = $this->newTrustedUser();
 
+		$this->overrideConfigValue( 'MathSearchDlockssMonitor', 'https://monitor.test/#file/' );
+
 		$html = $this->upload( $user, 'passphrase' );
 
 		$key = (string)$this->getServiceContainer()->getService( 'MathSearch.ManagedKeys' )->getKey( $user );
-		$this->assertStringContainsString( '(ipfsupload-done: ' . self::CID . ", $key)", $html );
+		$this->assertStringContainsString( '(ipfsupload-done: ' . self::CID . ", $key, ", $html );
+		$this->assertStringContainsString( 'href="https://monitor.test/#file/' . self::CID . '"', $html );
 		$cid = Cid::fromString( self::CID );
 		$signatures = $this->getServiceContainer()->getService( 'MathSearch.CidSignatures' )->get( $cid );
 		$this->assertCount( 1, $signatures );
@@ -88,7 +91,7 @@ class SpecialIpfsUploadTest extends SpecialPageTestBase {
 
 		$new = (string)$managedKeys->getKey( $user );
 		$this->assertNotSame( $old, $new );
-		$this->assertStringContainsString( "$new)", $html );
+		$this->assertStringContainsString( "$new, ", $html );
 	}
 
 	public function testResubmittingANewKeyKeepsIt() {

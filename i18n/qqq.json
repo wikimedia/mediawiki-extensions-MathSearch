@@ -184,5 +184,5 @@
 	"ipfsupload-badpassphrase": "Error on [[Special:IpfsUpload]] when the passphrase does not decrypt the managed key.",
 	"ipfsupload-nofile": "Error on [[Special:IpfsUpload]] when the form was sent without a file.",
 	"ipfsupload-error": "Error on [[Special:IpfsUpload]] when the IPFS node fails.\n\nParameters:\n* $1 - the error message of the HTTP request",
-	"ipfsupload-done": "Shown on [[Special:IpfsUpload]] after a successful upload.\n\nParameters:\n* $1 - the CID of the file\n* $2 - the public key of the user, a libp2p peer ID"
+	"ipfsupload-done": "Shown on [[Special:IpfsUpload]] after a successful upload.\n\nParameters:\n* $1 - the CID of the file\n* $2 - the public key of the user, a libp2p peer ID\n* $3 - the URL of the CID in the D-LOCKSS monitor, where the user can check the upload"
 }
