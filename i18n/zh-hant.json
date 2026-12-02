@@ -8,7 +8,8 @@
 			"Liuxinyu970226",
 			"Tranve",
 			"Winston Sung",
-			"捍粵者"
+			"捍粵者",
+			"LowensteinYang"
 		]
 	},
 	"mathsearch": "數學搜尋",
@@ -163,6 +164,7 @@
 	"quicksparqlstatements": "SPARQL QuickStatements 產生器",
 	"pidredirect": "永久標識碼重新導向",
 	"importfrompid": "從持久性識別碼匯入",
+	"mathsearch-protected-entity-edit": "$1 $2 受到保護，因為其 ID 低於 $3。編號較低的實體會保留在此處，作為快取的上游副本，以確保當上游 Wikibase 無法存取時仍能維持系統韌性。請在 $4 處對上游進行此項變更。",
 	"wikibase-listdatatypes-contentmath-head": "數學表現式（內容）",
 	"wikibase-listdatatypes-contentmath-body": "用於數學表達式、公式、方程式等資料的立即數欄位，以 LaTeX 中的 DRMF/DLMF 變體表達。"
 }
