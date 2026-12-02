@@ -165,5 +165,21 @@
 	"mathsearch-protected-entity-edit": "$1 $2 ten protección porque o seu identificador é inferior a $3. As entidades con números baixos mantéñense aquí como copias na caché das entradas principais para unha maior resiliencia cando Wikibase non está dispoñible. Fai este cambio na entrada principal en $4.",
 	"wikibase-listdatatypes-contentmath-head": "Expresión matemática (contido)",
 	"wikibase-listdatatypes-contentmath-body": "Campo de datos literal para as expresións matemáticas, as fórmulas, as ecuacións e similares, expresadas na variante DRMF/DLMF de LaTeX.",
-	"mathsearch-mathml-invalid": "MathML non válido: $1"
+	"mathsearch-mathml-invalid": "MathML non válido: $1",
+	"ipfsupload": "Subir a IPFS",
+	"ipfsupload-summary": "O ficheiro engádese ao nodo IPFS deste wiki e queda fixado alí. O wiki asina o seu CID cunha clave que che identifica para que D-LOCKSS poida rexistrar que ti fixeches a subida.",
+	"ipfsupload-file": "Ficheiro:",
+	"ipfsupload-key": "Clave pública:",
+	"ipfsupload-nokey": "Aínda non hai. A tú primeira subida creará a clave.",
+	"ipfsupload-download": "Descargar a clave privada",
+	"ipfsupload-section-file": "Ficheiro",
+	"ipfsupload-section-key": "A túa clave",
+	"ipfsupload-submit": "Subir e asinar",
+	"ipfsupload-passphrase": "Frase secreta da túa clave:",
+	"ipfsupload-passphrase-help": "O wiki conserva unha chave para ti e asina os teus ficheiros con ela. A frase secreta mantén a clave inutilizable sen ti; o wiki non a pode recuperar. Déixaa baleira se non a queres: deste xeito, calquera que poida ler a base de datos do wiki pode asinar no teu nome.",
+	"ipfsupload-newkey": "Crear unha clave nova con esta frase secreta se non abre a antiga, por exemplo, porque a esqueciches. Aquilo que se asinou coa clave antiga permanece asinado.",
+	"ipfsupload-badpassphrase": "A frase secreta non coincide coa túa clave. Se a esqueciches, crea unha clave nova.",
+	"ipfsupload-nofile": "Non se subiu ningún ficheiro.",
+	"ipfsupload-error": "O nodo IPFS non pode engadir o ficheiro: $1",
+	"ipfsupload-done": "O ficheiro engadiuse co CID <code>$1</code> e asinouse coa túa clave <code>$2</code>."
 }
