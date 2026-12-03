@@ -181,5 +181,5 @@
 	"ipfsupload-badpassphrase": "A frase secreta non coincide coa túa clave. Se a esqueciches, crea unha clave nova.",
 	"ipfsupload-nofile": "Non se subiu ningún ficheiro.",
 	"ipfsupload-error": "O nodo IPFS non pode engadir o ficheiro: $1",
-	"ipfsupload-done": "O ficheiro engadiuse co CID <code>$1</code> e asinouse coa túa clave <code>$2</code>."
+	"ipfsupload-done": "O ficheiro engadiuse co CID [$3 <code>$1</code>] e asinouse coa túa clave <code>$2</code>."
 }

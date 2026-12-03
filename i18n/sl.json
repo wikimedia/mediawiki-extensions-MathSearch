@@ -173,5 +173,5 @@
 	"ipfsupload-badpassphrase": "Geselska fraza ne ustreza vašemu ključu. Če ste jo pozabili, ustvarite nov ključ.",
 	"ipfsupload-nofile": "Naložena ni bila nobena datoteka.",
 	"ipfsupload-error": "Vozlišče IPFS ni moglo dodati datoteke: $1",
-	"ipfsupload-done": "Datoteka je bila dodana s CID <code>$1</code> in podpisana z vašim ključem <code>$2</code>."
+	"ipfsupload-done": "Datoteka je bila dodana s CID [$3 <code>$1</code>] in podpisana z vašim ključem <code>$2</code>."
 }

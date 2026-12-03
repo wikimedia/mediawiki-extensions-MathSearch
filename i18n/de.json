@@ -177,5 +177,5 @@
 	"ipfsupload-badpassphrase": "Die Passphrase stimmt nicht mit deinem Schlüssel überein. Falls du sie vergessen hast, erstelle bitte einen neuen Schlüssel.",
 	"ipfsupload-nofile": "Es wurde keine Datei hochgeladen.",
 	"ipfsupload-error": "Der IPFS-Knoten konnte die Datei nicht hinzufügen: $1",
-	"ipfsupload-done": "Die Datei wurde mit der CID <code>$1</code> hinzugefügt und mit deinem Schlüssel <code>$2</code> signiert."
+	"ipfsupload-done": "Die Datei wurde mit der CID [$3 <code>$1</code>] hinzugefügt und mit deinem Schlüssel <code>$2</code> signiert."
 }

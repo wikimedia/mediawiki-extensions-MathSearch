@@ -85,5 +85,5 @@
 	"ipfsupload-badpassphrase": "Weedha sirta ahi kuma habboona furahaaga. Haddii aad illowday, abuur furaha cusub.",
 	"ipfsupload-nofile": "Wax fayl ah lama soo gelin.",
 	"ipfsupload-error": "Noodhka IPFS ma awoodin inuu faylka ku daro: $1",
-	"ipfsupload-done": "Faylka waxaa lagu daray CID-ga <code>$1</code>, waxaana lagu saxiixay furahaaga <code>$2</code>."
+	"ipfsupload-done": "Faylka waxaa lagu daray CID [$3 <code>$1</code>] waxaana lagu saxiixay furahaaga <code>$2</code>."
 }
