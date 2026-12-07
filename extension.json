@@ -540,6 +540,24 @@
 			"services": [
 				"MathSearch.CidSignatures"
 			]
+		},
+		{
+			"path": "/math/v0/llms.txt",
+			"method": "GET",
+			"class": "\\MediaWiki\\Extension\\MathSearch\\Rest\\LlmsTxt",
+			"services": [
+				"MainConfig",
+				"RevisionLookup"
+			]
+		},
+		{
+			"path": "/math/v0/mcp",
+			"method": "POST",
+			"factory": "\\MediaWiki\\Extension\\MathSearch\\Rest\\Mcp::factory",
+			"services": [
+				"SearchEngineFactory",
+				"ObjectCacheFactory"
+			]
 		}
 	],
 	"manifest_version": 2,
