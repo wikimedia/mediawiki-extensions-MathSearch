@@ -46,7 +46,8 @@ class ChangeNotificationHook implements WikibaseChangeNotificationHook {
 		$params = [
 			'rows' => [ $change->getObjectId() ],
 			'username' => $change->getMetadata()['user_text'],
-			'jobname' => $change->getObjectId()
+			'jobname' => $change->getObjectId(),
+			'blank_pages' => true
 		];
 		if ( !$profileTypeChanged ) {
 			// Moves the profile page to the new label; skips items without a profile type.

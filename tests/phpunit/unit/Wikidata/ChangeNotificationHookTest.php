@@ -60,6 +60,7 @@ class ChangeNotificationHookTest extends MediaWikiUnitTestCase {
 		$this->assertCount( 1, $jobs );
 		$this->assertSame( 'CreateProfilePages', $jobs[0]->getType() );
 		$this->assertArrayNotHasKey( 'variable_prefix', $jobs[0]->getParams() );
+		$this->assertTrue( $jobs[0]->getParams()['blank_pages'] );
 	}
 
 	public function testEnglishLabelChange(): void {
@@ -67,6 +68,7 @@ class ChangeNotificationHookTest extends MediaWikiUnitTestCase {
 		$this->assertCount( 1, $jobs );
 		$this->assertSame( [ 'Q42' ], $jobs[0]->getParams()['rows'] );
 		$this->assertTrue( $jobs[0]->getParams()['variable_prefix'] );
+		$this->assertTrue( $jobs[0]->getParams()['blank_pages'] );
 	}
 
 	public function testLabelAndProfileTypeChangeQueueOneJob(): void {
