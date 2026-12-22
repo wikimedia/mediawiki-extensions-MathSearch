@@ -19,7 +19,6 @@ use MediaWiki\Logger\LoggerFactory;
 use MediaWiki\MediaWikiServices;
 use SimpleXMLElement;
 use Traversable;
-use function Eris\Generator\string;
 
 /**
  * @ingroup extensions
